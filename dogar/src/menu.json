@@ -1,7 +1,10 @@
 [
-  { "name": "Kulfi", "urdu": "قلفی", "category": "Kulfi", "price": 0, "available": true },
-  { "name": "Falooda Kulfi", "urdu": "فالودہ قلفی", "category": "Kulfi", "price": 0, "available": true },
-  { "name": "Mixed Sweets (per kg)", "urdu": "مکس مٹھائی", "category": "Sweets", "price": 0, "available": true },
-  { "name": "Gulab Jamun (per kg)", "urdu": "گلاب جامن", "category": "Sweets", "price": 0, "available": true },
-  { "name": "Rasmalai", "urdu": "رس ملائی", "category": "Sweets", "price": 0, "available": true }
+  { "name": "Milk", "urdu": "دودھ", "category": "Dairy", "price": 0, "available": true },
+  { "name": "Butter", "urdu": "مکھن", "category": "Dairy", "price": 0, "available": true },
+  { "name": "Yogurt", "urdu": "دہی", "category": "Dairy", "price": 0, "available": true },
+  { "name": "Desi Ghee", "urdu": "دیسی گھی", "category": "Dairy", "price": 0, "available": true },
+  { "name": "Kulfi", "urdu": "قلفی", "category": "Desserts", "price": 0, "available": true },
+  { "name": "Rass Malai", "urdu": "رس ملائی", "category": "Desserts", "price": 0, "available": true },
+  { "name": "Dood Jalebi", "urdu": "دودھ جلیبی", "category": "Desserts", "price": 0, "available": true },
+  { "name": "Burfi", "urdu": "برفی", "category": "Desserts", "price": 0, "available": true }
 ]
