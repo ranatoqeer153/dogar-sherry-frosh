@@ -1,60 +1,51 @@
-# Dogar Shireen Farosh | ڈوگر شیریں فروش
+# Dogar Sherry Frosh | ڈوگر شیری فروش
 
-> Website and digital menu for **Dogar Shireen Farosh**, a sweets and kulfi (قلفی) shop run by Danish Dogar.
+> Website and digital menu for **Dogar Sherry Frosh**: fresh milk, pure desi ghee, butter, yogurt and desserts.
 
-[![CI](https://github.com/YOUR_GITHUB_USERNAME/dogar-shireen-farosh/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_GITHUB_USERNAME/dogar-shireen-farosh/actions/workflows/ci.yml)
+[![Deploy website](https://github.com/dogar-sherry-frosh/dogar-sherry-frosh.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/dogar-sherry-frosh/dogar-sherry-frosh.github.io/actions/workflows/pages.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## Shop Details
-- **Name:** Dogar Shireen Farosh (ڈوگر شیریں فروش)
-- **Owner:** Danish Dogar (دانش ڈوگر)
-- **Phone (UAN):** 0321-9015495
-- **Speciality:** Kulfi, sweets and shireen items
+- **Name:** Dogar Sherry Frosh (ڈوگر شیری فروش)
+- **Phone:** 0321-9515495
+- **Products:** Milk, butter, yogurt, desi ghee, kulfi, rass malai, dood jalebi, burfi
 
 ## Features
 - Single-page shop website with an Urdu and English header
 - Menu loaded from one easy-to-edit file: `src/menu.json`
 - Tap-to-call and WhatsApp order buttons
-- Works on phones, free hosting with GitHub Pages
-- Ready-made issue and pull request templates
-
-## Getting Started
-```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/dogar-shireen-farosh.git
-cd dogar-shireen-farosh
-python3 -m http.server 8000 --directory src
-# open http://localhost:8000
-```
+- Works on phones and is hosted free on GitHub Pages
 
 ## Updating the Menu
 Edit `src/menu.json`. Each item has a name (English and Urdu), a category, a price and whether it is available:
 ```json
-{ "name": "Kulfi", "urdu": "قلفی", "category": "Kulfi", "price": 0, "available": true }
+{ "name": "Milk", "urdu": "دودھ", "category": "Dairy", "price": 0, "available": true }
 ```
-Set the real prices, then commit. Items with `"available": false` are hidden.
+Set the real price (for example `"price": 250`) and commit. A price of 0 shows no price on the website. Items with `"available": false` are hidden.
 
-## Publishing for Free (GitHub Pages)
-1. Push the repository to GitHub.
-2. Go to **Settings > Pages** and set the source to the `main` branch.
-3. Use the `/src` folder if offered, or move `src/` contents to the repository root.
+## Changing Contact Details
+Open `src/index.html` and edit the `SHOP` block near the bottom:
+```js
+phoneDisplay: "0321-9515495",
+phoneIntl: "923219515495"
+```
+
+## Publishing
+The website publishes automatically from the `src` folder every time you commit to the `main` branch. In **Settings > Pages**, the **Source** must be set to **GitHub Actions**.
 
 ## Project Structure
 ```
 .
-├── .github/          # Issue/PR templates and CI
-├── docs/             # Notes (branding, ideas)
+├── docs/             # Notes
 ├── src/
 │   ├── index.html    # Shop website
 │   ├── menu.json     # Menu items and prices
-│   └── assets/       # Logo and photos
+│   └── assets/       # Photos
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
 ├── LICENSE
 └── README.md
 ```
 
-## Contributing
-See [CONTRIBUTING.md](CONTRIBUTING.md).
-
 ## License
-MIT License. See [LICENSE](LICENSE). The shop name, logo and photos remain the property of Dogar Shireen Farosh.
+MIT License. See [LICENSE](LICENSE). The shop name, logo and photos remain the property of Dogar Sherry Frosh.
