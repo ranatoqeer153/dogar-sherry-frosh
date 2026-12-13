@@ -1,0 +1,7 @@
+[
+  { "name": "Kulfi", "urdu": "قلفی", "category": "Kulfi", "price": 0, "available": true },
+  { "name": "Falooda Kulfi", "urdu": "فالودہ قلفی", "category": "Kulfi", "price": 0, "available": true },
+  { "name": "Mixed Sweets (per kg)", "urdu": "مکس مٹھائی", "category": "Sweets", "price": 0, "available": true },
+  { "name": "Gulab Jamun (per kg)", "urdu": "گلاب جامن", "category": "Sweets", "price": 0, "available": true },
+  { "name": "Rasmalai", "urdu": "رس ملائی", "category": "Sweets", "price": 0, "available": true }
+]
