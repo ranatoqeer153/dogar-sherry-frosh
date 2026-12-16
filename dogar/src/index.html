@@ -16,14 +16,16 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f7f9f4;
+    background: #f5f8f1;
     color: #222;
 }
+
+/* HEADER */
 
 header {
     background: #07552f;
     color: white;
-    padding: 15px 5%;
+    padding: 12px 5%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -34,41 +36,48 @@ header {
 .logo-area {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 15px;
 }
 
-.logo-area img {
-    width: 75px;
-    height: 75px;
+.business-logo {
+    width: 85px;
+    height: 85px;
     object-fit: contain;
-    border-radius: 8px;
+    background: white;
+    border-radius: 10px;
 }
 
 .logo-area h2 {
-    font-size: 21px;
+    font-size: 23px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 8px;
+    margin: 10px;
     font-weight: bold;
 }
 
+nav a:hover {
+    color: #ffd700;
+}
+
+/* HERO */
+
 .hero {
     text-align: center;
-    padding: 65px 20px;
-    background: linear-gradient(135deg, #e7f5df, #ffffff);
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #e4f4dc, #ffffff);
 }
 
 .hero h1 {
+    font-size: 38px;
     color: #07552f;
-    font-size: 36px;
     margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 17px;
+    font-size: 18px;
     margin-bottom: 25px;
 }
 
@@ -82,45 +91,70 @@ nav a {
     font-weight: bold;
 }
 
+/* PRODUCTS */
+
 section {
-    padding: 45px 6%;
+    padding: 55px 6%;
     text-align: center;
 }
 
 section h2 {
+    font-size: 30px;
     color: #07552f;
-    margin-bottom: 25px;
-    font-size: 28px;
+    margin-bottom: 30px;
 }
 
 .products {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
 }
 
 .product {
     background: white;
-    padding: 25px 15px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #00000012;
-    border-bottom: 4px solid #159447;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000015;
+    transition: 0.3s;
+    padding-bottom: 20px;
 }
 
-.product .emoji {
-    font-size: 42px;
-    margin-bottom: 12px;
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
 }
 
 .product h3 {
     color: #07552f;
-    margin-bottom: 8px;
+    margin: 15px 0 8px;
+    font-size: 20px;
 }
 
-.about {
-    background: #eaf4e6;
-    line-height: 1.8;
+.product p {
+    color: #666;
+    padding: 0 10px;
 }
+
+/* ABOUT */
+
+.about {
+    background: #e8f3e2;
+    line-height: 1.9;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* CONTACT */
 
 .contact {
     background: #07552f;
@@ -131,13 +165,20 @@ section h2 {
     color: white;
 }
 
+.contact p {
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
 footer {
-    background: #063b22;
+    background: #043b22;
     color: white;
     text-align: center;
-    padding: 18px;
-    font-size: 14px;
+    padding: 20px;
 }
+
+/* WHATSAPP */
 
 .whatsapp {
     position: fixed;
@@ -149,21 +190,43 @@ footer {
     border-radius: 30px;
     text-decoration: none;
     font-weight: bold;
-    box-shadow: 0 3px 10px #0003;
+    box-shadow: 0 3px 12px #0004;
+    z-index: 100;
 }
 
-@media(max-width: 600px) {
+/* MOBILE */
+
+@media(max-width: 650px) {
+
     header {
         justify-content: center;
         text-align: center;
+    }
+
+    .logo-area {
+        justify-content: center;
+    }
+
+    .logo-area h2 {
+        font-size: 19px;
     }
 
     nav {
         width: 100%;
     }
 
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 14px;
+    }
+
     .hero h1 {
         font-size: 28px;
+    }
+
+    section {
+        padding: 40px 5%;
     }
 }
 </style>
@@ -171,107 +234,928 @@ footer {
 
 <body>
 
+<!-- HEADER -->
+
 <header>
+
     <div class="logo-area">
-        <img src="logo.webp" alt="Dogar Sherry Frosh Logo">
+
+        <img src="./logo.webp"
+             alt="Dogar Sherry Frosh Logo"
+             class="business-logo">
+
         <h2>Dogar Sherry Frosh</h2>
+
     </div>
 
     <nav>
         <a href="#home">Home</a>
         <a href="#products">Products</a>
-        <a href="#about">About</a>
+        <a href="#about">About Us</a>
         <a href="#contact">Contact</a>
     </nav>
+
 </header>
 
+
+<!-- HOME -->
+
 <div class="hero" id="home">
+
     <h1>Welcome to Dogar Sherry Frosh</h1>
-    <p>Fresh Dairy Products – Quality, Taste & Trust</p>
-    <a class="btn" href="#products">Explore Our Products</a>
+
+    <p>
+        Fresh Dairy Products, Traditional Taste
+        and Quality You Can Trust!
+    </p>
+
+    <a href="#products" class="btn">
+        Explore Our Products
+    </a>
+
 </div>
 
+
+<!-- PRODUCTS -->
+
 <section id="products">
-    <h2>Our Products</h2>
+
+    <h2>Our Fresh Products</h2>
 
     <div class="products">
 
         <div class="product">
-            <div class="emoji">🥛</div>
+            <img src="./products/milk.jpg" alt="Fresh Milk">
             <h3>Fresh Milk</h3>
             <p>Fresh and quality milk.</p>
         </div>
 
         <div class="product">
-            <div class="emoji">🧈</div>
+            <img src="./products/desi-ghee.jpg" alt="Desi Ghee">
             <h3>Desi Ghee</h3>
             <p>Traditional pure desi ghee.</p>
         </div>
 
         <div class="product">
-            <div class="emoji">🧈</div>
-            <h3>Butter</h3>
-            <p>Fresh and delicious butter.</p>
+            <img src="./products/butter.jpg" alt="Fresh Butter">
+            <h3>Fresh Butter</h3>
+            <p>Delicious traditional butter.</p>
         </div>
 
         <div class="product">
-            <div class="emoji">🥣</div>
-            <h3>Yogurt</h3>
-            <p>Fresh homemade yogurt.</p>
+            <img src="./products/yogurt.jpg" alt="Fresh Yogurt">
+            <h3>Fresh Yogurt</h3>
+            <p>Fresh and creamy yogurt.</p>
         </div>
 
         <div class="product">
-            <div class="emoji">🍬</div>
-            <h3>Jalebi</h3>
+            <img src="./products/jalebi.jpg" alt="Fresh Jalebi">
+            <h3>Fresh Jalebi</h3>
             <p>Traditional sweet jalebi.</p>
         </div>
 
         <div class="product">
-            <div class="emoji">🥛</div>
+            <img src="./products/lassi.jpg" alt="Special Lassi">
             <h3>Special Lassi</h3>
             <p>Refreshing traditional lassi.</p>
         </div>
 
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2>About Dogar Sherry Frosh</h2>
+
+    <p>
+        Dogar Sherry Frosh is dedicated to providing
+        quality dairy products and traditional sweets.
+        We offer fresh milk, pure desi ghee, butter,
+        yogurt, jalebi, lassi and much more.
+
+        Our priority is quality, freshness and customer
+        satisfaction.
+    </p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>
+        For orders, product information and details,
+        contact us on WhatsApp.
+    </p>
+
+    <a href="https://wa.me/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dogar Sherry Frosh | Fresh Dairy Products</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f1;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    background: #07552f;
+    color: white;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.business-logo {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    background: white;
+    border-radius: 10px;
+}
+
+.logo-area h2 {
+    font-size: 23px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #e4f4dc, #ffffff);
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #07552f;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #159447;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PRODUCTS */
+
+section {
+    padding: 55px 6%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    color: #07552f;
+    margin-bottom: 30px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000015;
+    transition: 0.3s;
+    padding-bottom: 20px;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.product h3 {
+    color: #07552f;
+    margin: 15px 0 8px;
+    font-size: 20px;
+}
+
+.product p {
+    color: #666;
+    padding: 0 10px;
+}
+
+/* ABOUT */
+
+.about {
+    background: #e8f3e2;
+    line-height: 1.9;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #07552f;
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact p {
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #043b22;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 3px 12px #0004;
+    z-index: 100;
+}
+
+/* MOBILE */
+
+@media(max-width: 650px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logo-area {
+        justify-content: center;
+    }
+
+    .logo-area h2 {
+        font-size: 19px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo-area">
+
+        <img src="./logo.webp"
+             alt="Dogar Sherry Frosh Logo"
+             class="business-logo">
+
+        <h2>Dogar Sherry Frosh</h2>
+
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+    <h1>Welcome to Dogar Sherry Frosh</h1>
+
+    <p>
+        Fresh Dairy Products, Traditional Taste
+        and Quality You Can Trust!
+    </p>
+
+    <a href="#products" class="btn">
+        Explore Our Products
+    </a>
+
+</div>
+
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+    <h2>Our Fresh Products</h2>
+
+    <div class="products">
+
         <div class="product">
-            <div class="emoji">🧀</div>
-            <h3>Pure Makhan</h3>
-            <p>Traditional fresh makhan.</p>
+            <img src="./products/milk.jpg" alt="Fresh Milk">
+            <h3>Fresh Milk</h3>
+            <p>Fresh and quality milk.</p>
         </div>
 
         <div class="product">
-            <div class="emoji">🍚</div>
-            <h3>Milk Sweets</h3>
-            <p>Delicious traditional dairy sweets.</p>
+            <img src="./products/desi-ghee.jpg" alt="Desi Ghee">
+            <h3>Desi Ghee</h3>
+            <p>Traditional pure desi ghee.</p>
+        </div>
+
+        <div class="product">
+            <img src="./products/butter.jpg" alt="Fresh Butter">
+            <h3>Fresh Butter</h3>
+            <p>Delicious traditional butter.</p>
+        </div>
+
+        <div class="product">
+            <img src="./products/yogurt.jpg" alt="Fresh Yogurt">
+            <h3>Fresh Yogurt</h3>
+            <p>Fresh and creamy yogurt.</p>
+        </div>
+
+        <div class="product">
+            <img src="./products/jalebi.jpg" alt="Fresh Jalebi">
+            <h3>Fresh Jalebi</h3>
+            <p>Traditional sweet jalebi.</p>
+        </div>
+
+        <div class="product">
+            <img src="./products/lassi.jpg" alt="Special Lassi">
+            <h3>Special Lassi</h3>
+            <p>Refreshing traditional lassi.</p>
         </div>
 
     </div>
+
 </section>
+
+
+<!-- ABOUT -->
 
 <section class="about" id="about">
-    <h2>About Our Business</h2>
+
+    <h2>About Dogar Sherry Frosh</h2>
+
     <p>
-        Dogar Sherry Frosh is committed to providing quality dairy
-        products and traditional sweets. We offer fresh milk,
-        desi ghee, butter, yogurt, jalebi, lassi and much more.
-        Your trust and satisfaction are our priority.
+        Dogar Sherry Frosh is dedicated to providing
+        quality dairy products and traditional sweets.
+        We offer fresh milk, pure desi ghee, butter,
+        yogurt, jalebi, lassi and much more.
+
+        Our priority is quality, freshness and customer
+        satisfaction.
     </p>
+
 </section>
+
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
+
     <h2>Contact Us</h2>
-    <p>For orders and information, contact us on WhatsApp.</p>
-    <br>
-    <a class="btn" href="https://wa.me/923219515495">
-        Order on WhatsApp
+
+    <p>
+        For orders, product information and details,
+        contact us on WhatsApp.
+    </p>
+
+    <a href="https://wa.me/92321
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dogar Sherry Frosh | Fresh Dairy Products</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f1;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    background: #07552f;
+    color: white;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.business-logo {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    background: white;
+    border-radius: 10px;
+}
+
+.logo-area h2 {
+    font-size: 23px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #e4f4dc, #ffffff);
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #07552f;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #159447;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PRODUCTS */
+
+section {
+    padding: 55px 6%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    color: #07552f;
+    margin-bottom: 30px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000015;
+    transition: 0.3s;
+    padding-bottom: 20px;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.product h3 {
+    color: #07552f;
+    margin: 15px 0 8px;
+    font-size: 20px;
+}
+
+.product p {
+    color: #666;
+    padding: 0 10px;
+}
+
+/* ABOUT */
+
+.about {
+    background: #e8f3e2;
+    line-height: 1.9;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #07552f;
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact p {
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #043b22;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 3px 12px #0004;
+    z-index: 100;
+}
+
+/* MOBILE */
+
+@media(max-width: 650px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logo-area {
+        justify-content: center;
+    }
+
+    .logo-area h2 {
+        font-size: 19px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo-area">
+
+        <img src="./logo.webp"
+             alt="Dogar Sherry Frosh Logo"
+             class="business-logo">
+
+        <h2>Dogar Sherry Frosh</h2>
+
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+    <h1>Welcome to Dogar Sherry Frosh</h1>
+
+    <p>
+        Fresh Dairy Products, Traditional Taste
+        and Quality You Can Trust!
+    </p>
+
+    <a href="#products" class="btn">
+        Explore Our Products
     </a>
+
+</div>
+
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+    <h2>Our Fresh Products</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="./products/milk.jpg" alt="Fresh Milk">
+            <h3>Fresh Milk</h3>
+            <p>Fresh and quality milk.</p>
+        </div>
+
+        <div class="product">
+            <img src="./products/desi-ghee.jpg" alt="Desi Ghee">
+            <h3>Desi Ghee</h3>
+            <p>Traditional pure desi ghee.</p>
+        </div>
+
+        <div class="product">
+            <img src="./products/butter.jpg" alt="Fresh Butter">
+            <h3>Fresh Butter</h3>
+            <p>Delicious traditional butter.</p>
+        </div>
+
+        <div class="product">
+            <img src="./products/yogurt.jpg" alt="Fresh Yogurt">
+            <h3>Fresh Yogurt</h3>
+            <p>Fresh and creamy yogurt.</p>
+        </div>
+
+        <div class="product">
+            <img src="./products/jalebi.jpg" alt="Fresh Jalebi">
+            <h3>Fresh Jalebi</h3>
+            <p>Traditional sweet jalebi.</p>
+        </div>
+
+        <div class="product">
+            <img src="./products/lassi.jpg" alt="Special Lassi">
+            <h3>Special Lassi</h3>
+            <p>Refreshing traditional lassi.</p>
+        </div>
+
+    </div>
+
 </section>
 
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2>About Dogar Sherry Frosh</h2>
+
+    <p>
+        Dogar Sherry Frosh is dedicated to providing
+        quality dairy products and traditional sweets.
+        We offer fresh milk, pure desi ghee, butter,
+        yogurt, jalebi, lassi and much more.
+
+        Our priority is quality, freshness and customer
+        satisfaction.
+    </p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>
+        For orders, product information and details,
+        contact us on WhatsApp.
+    </p>
+
+    <a href="https://wa.me/923219515495"
+       class="btn"
+       target="_blank">
+       Order on WhatsApp
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
 <footer>
-    © 2026 Dogar Sherry Frosh. All Rights Reserved.
+
+    <p>
+        © 2026 Dogar Sherry Frosh.
+        All Rights Reserved.
+    </p>
+
 </footer>
 
-<a class="whatsapp"
-   href="https://wa.me/923219515495"
+
+<!-- WHATSAPP BUTTON -->
+
+<a href="https://wa.me/923219515495"
+   class="whatsapp"
+   target="_blank">
+   WhatsApp Order
+</a>
+
+</body>
+</html>
+"
+       class="btn"
+       target="_blank">
+       Order on WhatsApp
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Dogar Sherry Frosh.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- WHATSAPP BUTTON -->
+
+<a href="https://wa.me/923219515495"
+   class="whatsapp"
+   target="_blank">
+   WhatsApp Order
+</a>
+
+</body>
+</html>
+"
+       class="btn"
+       target="_blank">
+       Order on WhatsApp
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Dogar Sherry Frosh.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- WHATSAPP BUTTON -->
+
+<a href="https://wa.me/923219515495"
+   class="whatsapp"
    target="_blank">
    WhatsApp Order
 </a>
