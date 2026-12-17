@@ -1,980 +1,128 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#103d2b">
-
-<title>DSF | Dogar Sherry Frosh</title>
-<meta name="description" content="Dogar Sherry Frosh – Fresh milk, yogurt, butter, desi ghee, jalebi and quality dairy products in Lahore.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-
+<title>Dogar Dairy Point | Fresh Dairy in Lahore</title>
+<meta name="description" content="Fresh milk, yogurt, butter, desi ghee and jalebi in Lahore.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <style>
-:root {
-  --green: #103d2b;
-  --dark: #09271c;
-  --gold: #d9ad55;
-  --cream: #faf8f1;
-  --white: #ffffff;
-  --text: #24342b;
-  --muted: #758178;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'DM Sans', sans-serif;
-  background: var(--cream);
-  color: var(--text);
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-button {
-  font-family: inherit;
-  cursor: pointer;
-}
-
-/* TOP BAR */
-
-.topbar {
-  background: var(--dark);
-  color: white;
-  text-align: center;
-  padding: 10px;
-  font-size: 12px;
-  letter-spacing: 1px;
-}
-
-/* HEADER */
-
-header {
-  background: var(--green);
-  color: white;
-  padding: 15px 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  box-shadow: 0 5px 20px #0002;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.logo {
-  width: 60px;
-  height: 60px;
-  border: 2px solid var(--gold);
-  border-radius: 50%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  color: var(--gold);
-  background: #ffffff08;
-  flex-shrink: 0;
-}
-
-.logo svg {
-  width: 37px;
-  height: 28px;
-}
-
-.logo strong {
-  font-size: 13px;
-  letter-spacing: 3px;
-  line-height: 1;
-}
-
-.brand-name h2 {
-  font-family: 'Playfair Display', serif;
-  color: white;
-  font-size: 21px;
-}
-
-.brand-name span {
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 3px;
-  font-weight: 700;
-}
-
-nav {
-  display: flex;
-  gap: 27px;
-  align-items: center;
-}
-
-nav a {
-  font-size: 13px;
-  font-weight: 600;
-  transition: .3s;
-}
-
-nav a:hover {
-  color: var(--gold);
-}
-
-.nav-order {
-  background: var(--gold);
-  color: var(--dark);
-  padding: 12px 20px;
-  border-radius: 30px;
-}
-
-/* HERO */
-
-.hero {
-  min-height: 570px;
-  display: flex;
-  align-items: center;
-  padding: 75px 8%;
-  background:
-    linear-gradient(90deg, rgba(5,31,21,.95), rgba(5,31,21,.72), rgba(5,31,21,.20)),
-    url('https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1800&q=85');
-  background-position: center;
-  background-size: cover;
-  color: white;
-}
-
-.hero-content {
-  max-width: 650px;
-}
-
-.hero-tag {
-  display: inline-block;
-  border: 1px solid var(--gold);
-  color: var(--gold);
-  padding: 9px 17px;
-  border-radius: 30px;
-  font-size: 11px;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
-}
-
-.hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(42px, 6vw, 72px);
-  line-height: 1.1;
-  margin-bottom: 22px;
-}
-
-.hero h1 span {
-  color: var(--gold);
-}
-
-.hero p {
-  font-size: 16px;
-  line-height: 1.9;
-  color: #e0e9e2;
-  max-width: 520px;
-  margin-bottom: 30px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 15px 27px;
-  border-radius: 30px;
-  background: var(--gold);
-  color: var(--dark);
-  font-weight: 800;
-  font-size: 14px;
-  border: none;
-  transition: .3s;
-}
-
-.btn:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px #0003;
-}
-
-.btn-outline {
-  background: transparent;
-  color: white;
-  border: 1px solid white;
-  margin-left: 10px;
-}
-
-/* FEATURES */
-
-.features {
-  background: white;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  padding: 30px 8%;
-  gap: 20px;
-  text-align: center;
-}
-
-.feature {
-  padding: 10px;
-}
-
-.feature .icon {
-  font-size: 29px;
-  margin-bottom: 8px;
-}
-
-.feature h3 {
-  font-size: 15px;
-  color: var(--green);
-}
-
-.feature p {
-  font-size: 12px;
-  color: var(--muted);
-  margin-top: 5px;
-}
-
-/* SECTION */
-
-.section {
-  padding: 85px 7%;
-}
-
-.section-heading {
-  text-align: center;
-  margin-bottom: 45px;
-}
-
-.section-heading span {
-  color: #a57a32;
-  font-weight: 800;
-  font-size: 11px;
-  letter-spacing: 3px;
-}
-
-.section-heading h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(30px, 4vw, 43px);
-  color: var(--green);
-  margin: 12px 0;
-}
-
-.section-heading p {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-/* PRODUCTS */
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-}
-
-.product-card {
-  background: white;
-  border-radius: 15px;
-  overflow: hidden;
-  box-shadow: 0 5px 25px #153a2410;
-  transition: .3s;
-}
-
-.product-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 15px 35px #153a2420;
-}
-
-.product-image {
-  height: 235px;
-  position: relative;
-  overflow: hidden;
-  background: #eee;
-}
-
-.product-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: .5s;
-}
-
-.product-card:hover img {
-  transform: scale(1.06);
-}
-
-.product-info {
-  padding: 23px;
-}
-
-.product-info h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 23px;
-  color: var(--green);
-  margin-bottom: 8px;
-}
-
-.product-info p {
-  font-size: 13px;
-  color: var(--muted);
-  line-height: 1.7;
-  min-height: 45px;
-  margin-bottom: 18px;
-}
-
-.product-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1px solid #eee;
-  padding-top: 15px;
-}
-
-.product-bottom span {
-  font-size: 12px;
-  font-weight: 700;
-  color: #a57a32;
-}
-
-.order-small {
-  background: var(--green);
-  color: white;
-  padding: 10px 15px;
-  border-radius: 25px;
-  font-size: 11px;
-  font-weight: 700;
-  border: none;
-}
-
-.order-small:hover {
-  background: var(--gold);
-  color: var(--dark);
-}
-
-/* ABOUT */
-
-.about {
-  background: var(--green);
-  color: white;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 55px;
-  padding: 85px 8%;
-}
-
-.about-image {
-  height: 380px;
-  border-radius: 18px;
-  overflow: hidden;
-}
-
-.about-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.about-content span {
-  color: var(--gold);
-  font-weight: 800;
-  font-size: 12px;
-  letter-spacing: 3px;
-}
-
-.about-content h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 40px;
-  margin: 18px 0;
-}
-
-.about-content p {
-  color: #d4e2d8;
-  font-size: 14px;
-  line-height: 2;
-  margin-bottom: 25px;
-}
-
-.about-points {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-  font-size: 13px;
-  font-weight: 600;
-}
-
-/* BANNER */
-
-.banner {
-  padding: 75px 20px;
-  text-align: center;
-  background: #f0eadb;
-}
-
-.banner h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(28px, 4vw, 40px);
-  color: var(--green);
-  margin-bottom: 15px;
-}
-
-.banner p {
-  color: var(--muted);
-  margin-bottom: 25px;
-  font-size: 14px;
-}
-
-/* CONTACT */
-
-.contact {
-  padding: 75px 7%;
-  background: white;
-  text-align: center;
-}
-
-.contact-box {
-  max-width: 650px;
-  margin: auto;
-  padding: 35px;
-  background: var(--cream);
-  border-radius: 18px;
-}
-
-.contact-box h2 {
-  font-family: 'Playfair Display', serif;
-  color: var(--green);
-  font-size: 32px;
-  margin-bottom: 15px;
-}
-
-.contact-box p {
-  color: var(--muted);
-  line-height: 1.8;
-  margin-bottom: 25px;
-}
-
-/* FOOTER */
-
-footer {
-  background: var(--dark);
-  color: white;
-  padding: 45px 7% 20px;
-  text-align: center;
-}
-
-footer .footer-brand {
-  font-family: 'Playfair Display', serif;
-  font-size: 29px;
-  color: var(--gold);
-  margin-bottom: 10px;
-}
-
-footer p {
-  font-size: 13px;
-  color: #c5d0c9;
-  margin: 10px 0;
-}
-
-.footer-links {
-  margin: 25px 0;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 25px;
-  font-size: 13px;
-}
-
-.footer-links a:hover {
-  color: var(--gold);
-}
-
-.copyright {
-  border-top: 1px solid #ffffff20;
-  padding-top: 20px;
-  margin-top: 20px;
-  font-size: 11px;
-}
-
-/* FLOATING WHATSAPP */
-
-.whatsapp {
-  position: fixed;
-  right: 22px;
-  bottom: 22px;
-  z-index: 200;
-  width: 58px;
-  height: 58px;
-  background: #20bd64;
-  color: white;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 27px;
-  box-shadow: 0 5px 20px #0003;
-}
-
-/* MOBILE */
-
-@media(max-width: 850px) {
-  header {
-    padding: 12px 4%;
-  }
-
-  nav {
-    gap: 12px;
-  }
-
-  nav a {
-    font-size: 11px;
-  }
-
-  .products {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .about {
-    gap: 30px;
-  }
-}
-
-@media(max-width: 600px) {
-  .topbar {
-    font-size: 10px;
-  }
-
-  header {
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-
-  .logo {
-    width: 49px;
-    height: 49px;
-  }
-
-  .brand-name h2 {
-    font-size: 17px;
-  }
-
-  nav {
-    width: 100%;
-    justify-content: space-between;
-    gap: 7px;
-  }
-
-  nav a {
-    font-size: 10px;
-  }
-
-  .nav-order {
-    padding: 9px 12px;
-  }
-
-  .hero {
-    min-height: 500px;
-    padding: 60px 7%;
-  }
-
-  .hero p {
-    font-size: 14px;
-  }
-
-  .btn {
-    padding: 13px 19px;
-    font-size: 12px;
-  }
-
-  .features {
-    padding: 25px 3%;
-    gap: 5px;
-  }
-
-  .feature h3 {
-    font-size: 12px;
-  }
-
-  .feature p {
-    font-size: 10px;
-  }
-
-  .section {
-    padding: 60px 5%;
-  }
-
-  .products {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .product-image {
-    height: 230px;
-  }
-
-  .about {
-    grid-template-columns: 1fr;
-    padding: 60px 7%;
-  }
-
-  .about-image {
-    height: 260px;
-  }
-
-  .about-content h2 {
-    font-size: 32px;
-  }
-
-  .contact-box {
-    padding: 25px 15px;
-  }
+:root{--green:#103d2b;--dark:#09271c;--gold:#e5b550;--cream:#faf8f1;--muted:#6f7c73}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:#24342b;line-height:1.6}
+a{text-decoration:none;color:inherit}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.2}
+.topbar{background:linear-gradient(90deg,#09271c,#1f6b35,#09271c);color:#fff;text-align:center;padding:9px;font-size:12px}
+header{background:#fff;padding:10px 6%;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;border-bottom:4px solid #3f9b35}
+header img{display:block;height:68px}
+nav{display:flex;gap:24px;align-items:center;font-size:14px;font-weight:600;color:var(--green)}
+nav a:hover{color:#2f8a2a}
+.btn{display:inline-block;background:var(--gold);color:var(--dark);border:0;border-radius:30px;padding:12px 24px;font:800 14px 'DM Sans',sans-serif;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.hero{min-height:600px;display:flex;align-items:center;padding:70px 8%;color:#fff;background:linear-gradient(90deg,#051f15f2,#051f15b0,#051f1533),url('https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero div{max-width:620px}
+.hero h1{font-size:clamp(40px,6vw,72px);margin-bottom:18px}
+.hero p{margin-bottom:28px}
+.features{position:relative;margin:-48px 7% 0;background:#fff;border-radius:20px;box-shadow:0 18px 45px #0d362822;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:24px;text-align:center}
+.features b{display:block;color:var(--green)}
+.features i{display:block;font-size:30px;font-style:normal}
+section.pad{padding:80px 7%}
+.title{text-align:center;color:var(--green);font-size:clamp(30px,4vw,42px);margin-bottom:40px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{background:#fff;border:1px solid #e6ede4;border-radius:22px;overflow:hidden;box-shadow:0 8px 25px #153a2412;transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.card div{padding:20px}
+.card h3{color:var(--green);font-size:22px}
+.card p{color:var(--muted);font-size:14px;margin:6px 0 16px}
+.about{background:linear-gradient(135deg,#103d2b,#1b5c38);color:#fff;text-align:center}
+.about h2{font-size:36px;margin-bottom:16px}
+.about p{max-width:650px;margin:auto}
+.contact{text-align:center;background:linear-gradient(135deg,#eef6e6,#fbf1d6)}
+.contact p{margin-bottom:24px}
+footer{background:var(--dark);color:#c5d0c9;text-align:center;padding:30px;font-size:13px}
+.wa{position:fixed;right:20px;bottom:20px;z-index:20;width:56px;height:56px;border-radius:50%;background:#20bd64;color:#fff;font-size:27px;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 20px #0004}
+@media(max-width:600px){
+header{justify-content:center}
+header img{height:56px}
+nav{gap:14px;font-size:12px}
+nav .btn{padding:8px 12px;font-size:12px}
+.features{margin:-28px 4% 0;padding:14px 8px;font-size:11px}
+section.pad{padding:60px 5%}
 }
 </style>
 </head>
-
 <body>
 
-<div class="topbar">
-  ✦ FRESH DAIRY PRODUCTS • QUALITY • TASTE • TRUST ✦
-</div>
+<div class="topbar">Fresh dairy products • Quality • Taste • Trust</div>
 
 <header>
-
-  <a href="#home" class="brand">
-    <div class="logo">
-      <!-- DSF buffalo-inspired brand mark -->
-      <svg viewBox="0 0 100 65" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M10 16 Q0 0 20 9 L34 20 L66 20 L80 9 Q100 0 90 16 L77 34 L75 51 L65 60 L35 60 L25 51 L23 34 Z"
-          fill="#D9AD55"/>
-        <path d="M33 30 L43 37 L50 31 L57 37 L67 30 L63 48 L50 54 L37 48 Z"
-          fill="#103D2B"/>
-        <circle cx="37" cy="30" r="3" fill="#103D2B"/>
-        <circle cx="63" cy="30" r="3" fill="#103D2B"/>
-      </svg>
-      <strong>DSF</strong>
-    </div>
-    <div class="brand-name">
-      <h2>Dogar Sherry Frosh</h2>
-      <span>PURE • FRESH • NATURAL</span>
-    </div>
-  </a>
-
+  <a href="#home"><img src="logo.png" alt="Dogar Dairy Point"></a>
   <nav>
     <a href="#home">Home</a>
     <a href="#products">Products</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
-    <a href="#products" class="nav-order">Shop Now</a>
+    <a href="#products" class="btn">Shop Now</a>
   </nav>
-
 </header>
 
-<!-- HERO SECTION -->
-
 <section class="hero" id="home">
-  <div class="hero-content">
-
-    <div class="hero-tag">WELCOME TO DSF</div>
-
-    <h1>Freshness You Can <span>Trust.</span></h1>
-
-    <p>
-      Discover the natural taste of quality dairy products.
-      From fresh milk and creamy yogurt to traditional desi ghee
-      and delicious jalebi, we bring freshness to your family.
-    </p>
-
-    <a href="#products" class="btn">Explore Products →</a>
-    <a href="#contact" class="btn btn-outline">Contact Us</a>
-
+  <div>
+    <h1>Freshness You Can Trust</h1>
+    <p>Fresh milk, creamy yogurt, butter, traditional desi ghee and delicious jalebi for your family.</p>
+    <a href="#products" class="btn">Explore Products</a>
   </div>
 </section>
 
-<!-- FEATURES -->
+<div class="features">
+  <div><i>🥛</i><b>Fresh Dairy</b>Everyday essentials</div>
+  <div><i>🌿</i><b>Quality Products</b>Carefully selected</div>
+  <div><i>❤️</i><b>Customer Care</b>You matter to us</div>
+</div>
 
-<section class="features">
-
-  <div class="feature">
-    <div class="icon">🥛</div>
-    <h3>Fresh Dairy</h3>
-    <p>Everyday dairy essentials</p>
-  </div>
-
-  <div class="feature">
-    <div class="icon">🌿</div>
-    <h3>Quality Products</h3>
-    <p>Carefully selected products</p>
-  </div>
-
-  <div class="feature">
-    <div class="icon">❤️</div>
-    <h3>Customer Care</h3>
-    <p>Your satisfaction matters</p>
-  </div>
-
+<section class="pad" id="products">
+  <h2 class="title">Our Products</h2>
+  <div class="products" id="list"></div>
 </section>
 
-<!-- PRODUCTS -->
-
-<section class="section" id="products">
-
-  <div class="section-heading">
-    <span>OUR COLLECTION</span>
-    <h2>Explore Our Products</h2>
-    <p>Discover delicious dairy and traditional favourites.</p>
-  </div>
-
-  <div class="products">
-
-    <div class="product-card">
-      <div class="product-image">
-        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=900&q=80"
-          alt="Fresh milk in a glass" loading="lazy">
-      </div>
-      <div class="product-info">
-        <h3>Fresh Milk</h3>
-        <p>Fresh milk for your everyday family needs.</p>
-        <div class="product-bottom">
-          <span>FRESH & PURE</span>
-          <button class="order-small" onclick="orderProduct('Fresh Milk')">Order Now</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="product-card">
-      <div class="product-image">
-        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80"
-          alt="Yogurt dessert" loading="lazy">
-      </div>
-      <div class="product-info">
-        <h3>Fresh Yogurt</h3>
-        <p>Delicious and creamy yogurt for your meals.</p>
-        <div class="product-bottom">
-          <span>CREAMY TASTE</span>
-          <button class="order-small" onclick="orderProduct('Fresh Yogurt')">Order Now</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="product-card">
-      <div class="product-image">
-        <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=900&q=80"
-          alt="Butter" loading="lazy">
-      </div>
-      <div class="product-info">
-        <h3>Fresh Butter</h3>
-        <p>Rich buttery goodness for your favourite dishes.</p>
-        <div class="product-bottom">
-          <span>RICH & CREAMY</span>
-          <button class="order-small" onclick="orderProduct('Fresh Butter')">Order Now</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="product-card">
-      <div class="product-image">
-        <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=80"
-          alt="Golden cooking oil in a glass bottle" loading="lazy">
-      </div>
-      <div class="product-info">
-        <h3>Desi Ghee</h3>
-        <p>Traditional desi ghee for authentic home cooking.</p>
-        <div class="product-bottom">
-          <span>TRADITIONAL</span>
-          <button class="order-small" onclick="orderProduct('Desi Ghee')">Order Now</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="product-card">
-      <div class="product-image">
-        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80"
-          alt="Traditional sweet food" loading="lazy">
-      </div>
-      <div class="product-info">
-        <h3>Fresh Jalebi</h3>
-        <p>Traditional sweet treats for every occasion.</p>
-        <div class="product-bottom">
-          <span>SWEET & DELICIOUS</span>
-          <button class="order-small" onclick="orderProduct('Fresh Jalebi')">Order Now</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="product-card">
-      <div class="product-image">
-        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=900&q=80"
-          alt="Milk and dairy products" loading="lazy">
-      </div>
-      <div class="product-info">
-        <h3>More Dairy Products</h3>
-        <p>Explore more products available at our shop.</p>
-        <div class="product-bottom">
-          <span>MORE TO DISCOVER</span>
-          <button class="order-small" onclick="orderProduct('Other Dairy Products')">Order Now</button>
-        </div>
-      </div>
-    </div>
-
-  </div>
+<section class="pad about" id="about">
+  <h2>Welcome to Dogar Dairy Point</h2>
+  <p>We bring quality dairy products and traditional flavours to your table, including milk, yogurt, butter, desi ghee, jalebi and many everyday favourites.</p>
 </section>
 
-<!-- ABOUT -->
-
-<section class="about" id="about">
-
-  <div class="about-image">
-    <img src="https://images.unsplash.com/photo-1528498033373-3c6c08e93d79?auto=format&fit=crop&w=1000&q=80"
-      alt="Fresh dairy products" loading="lazy">
-  </div>
-
-  <div class="about-content">
-    <span>ABOUT OUR BRAND</span>
-
-    <h2>Welcome to Dogar Sherry Frosh</h2>
-
-    <p>
-      At Dogar Sherry Frosh, we believe in bringing quality
-      dairy products and traditional flavours to your table.
-      Our collection includes milk, yogurt, butter, desi ghee,
-      jalebi and many more everyday favourites.
-    </p>
-
-    <div class="about-points">
-      <div>✓ Quality Products</div>
-      <div>✓ Fresh Selection</div>
-      <div>✓ Traditional Taste</div>
-      <div>✓ Customer Service</div>
-    </div>
-  </div>
-
+<section class="pad contact" id="contact">
+  <h2 class="title">Contact Us</h2>
+  <p>Visit our shop in Tajpura, Lahore, or WhatsApp us on 0321-9515495.</p>
+  <a class="btn" href="https://wa.me/923219515495" target="_blank">WhatsApp Us</a>
 </section>
 
-<!-- ORDER BANNER -->
+<footer>© 2026 Dogar Dairy Point. All Rights Reserved.</footer>
 
-<section class="banner">
-  <h2>Bring Freshness to Your Home!</h2>
-  <p>Contact us today to enquire about our products and orders.</p>
-  <a href="#contact" class="btn">Get In Touch →</a>
-</section>
-
-<!-- CONTACT -->
-
-<section class="contact" id="contact">
-
-  <div class="section-heading">
-    <span>WE ARE HERE FOR YOU</span>
-    <h2>Contact DSF</h2>
-    <p>We would love to hear from you.</p>
-  </div>
-
-  <div class="contact-box">
-    <h2>Dogar Sherry Frosh</h2>
-    <p>
-      Visit our shop in Tajpura, Lahore, or contact us
-      on WhatsApp for product enquiries and orders.
-    </p>
-
-    <a href="#" id="contactWhatsapp" class="btn">
-      WhatsApp Us →
-    </a>
-  </div>
-
-</section>
-
-<!-- FOOTER -->
-
-<footer>
-
-  <div class="footer-brand">DSF</div>
-
-  <h3>Dogar Sherry Frosh</h3>
-
-  <p>Pure • Fresh • Natural</p>
-
-  <div class="footer-links">
-    <a href="#home">Home</a>
-    <a href="#products">Products</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact</a>
-  </div>
-
-  <div class="copyright">
-    © <span id="year"></span> Dogar Sherry Frosh (DSF).
-    All Rights Reserved.
-  </div>
-
-</footer>
-
-<!-- FLOATING WHATSAPP -->
-
-<a href="#" id="floatingWhatsapp" class="whatsapp"
-   aria-label="Contact us on WhatsApp">
-  ☎
-</a>
+<a class="wa" href="https://wa.me/923219515495" target="_blank" aria-label="WhatsApp">☎</a>
 
 <script>
+const products = [
+  ["Fresh Milk","1563636619-e9143da7973b","Fresh milk for your family's daily needs."],
+  ["Fresh Yogurt","1488477181946-6428a0291777","Delicious, creamy yogurt for your meals."],
+  ["Fresh Butter","1589985270826-4b7bb135bc9d","Rich buttery goodness for your dishes."],
+  ["Desi Ghee","1474979266404-7eaacbcd87c5","Traditional ghee for home cooking."],
+  ["Fresh Jalebi","1601050690597-df0568f70950","Sweet treats for every occasion."],
+  ["More Dairy Products","1550583724-b2692b85b150","Explore more items at our shop."]
+];
 
-// =======================================
-// DSF WEBSITE SETTINGS
-// =======================================
-
-// IMPORTANT:
-// Replace this with your WhatsApp number.
-// Pakistan example: 923001234567
-// Do not use +, spaces or dashes.
-
-const WHATSAPP_NUMBER = "923XXXXXXXXX";
-
-// =======================================
-// WHATSAPP ORDER SYSTEM
-// =======================================
-
-function openWhatsApp(message) {
-
-  if (!/^92\d{10}$/.test(WHATSAPP_NUMBER)) {
-    alert("Please add your correct WhatsApp number in the HTML settings first.");
-    return;
-  }
-
-  const url = "https://wa.me/" + WHATSAPP_NUMBER +
-    "?text=" + encodeURIComponent(message);
-
-  window.open(url, "_blank");
-}
-
-function orderProduct(product) {
-
-  const message =
-    "Assalam-o-Alaikum! I am interested in ordering " +
-    product + " from Dogar Sherry Frosh (DSF). " +
-    "Please share the price and availability.";
-
-  openWhatsApp(message);
-}
-
-document.getElementById("contactWhatsapp").addEventListener("click", function(e) {
-  e.preventDefault();
-  openWhatsApp("Assalam-o-Alaikum! I would like to know more about DSF products.");
-});
-
-document.getElementById("floatingWhatsapp").addEventListener("click", function(e) {
-  e.preventDefault();
-  openWhatsApp("Assalam-o-Alaikum! I want to contact Dogar Sherry Frosh.");
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
+document.getElementById("list").innerHTML = products.map(([name, id, text]) => {
+  const msg = encodeURIComponent("Assalam-o-Alaikum! I want to order " + name + ". Please share the price and availability.");
+  return `<article class="card">
+    <img src="https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&q=80" alt="${name}" loading="lazy">
+    <div>
+      <h3>${name}</h3>
+      <p>${text}</p>
+      <a class="btn" href="https://wa.me/923219515495?text=${msg}" target="_blank">Order Now</a>
+    </div>
+  </article>`;
+}).join("");
 </script>
-
 </body>
 </html>
